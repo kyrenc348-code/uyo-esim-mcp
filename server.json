@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.uyosim/uyo-esim",
+  "title": "UYO eSIM Travel Data Catalog",
+  "description": "Read-only MCP server for searching and recommending 440+ live 5G travel eSIM plans across 117+ destinations (Japan, Korea, Thailand, China, Europe, USA, Global).",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.uyosim.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.uyosim.com/api/mcp"
+    }
+  ]
+}
