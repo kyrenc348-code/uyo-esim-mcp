@@ -1,5 +1,7 @@
 # UYO eSIM MCP Server (`com.uyosim/uyo-esim`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kyrenc348-code-uyo-esim-mcp-b1e0f4ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kyrenc348-code-uyo-esim-mcp-b1e0f4ae)
+
 Remote, read-only **Model Context Protocol (MCP)** server for discovering and comparing **440+ live 5G travel eSIM plans** across **117+ destinations** (Japan, South Korea, Thailand, China, Singapore, Malaysia, Indonesia/Bali, Europe 35 countries, USA, and Global) powered by [UYO eSIM](https://www.uyosim.com) (UYO LLC, Missouri, USA).
 
 ## Remote Endpoint (Streamable HTTP, No Auth Required)
