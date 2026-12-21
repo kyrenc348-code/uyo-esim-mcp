@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kyrenc348-code/uyo-esim",
   "title": "UYO eSIM Travel Data Catalog",
-  "description": "Live catalog of 553 5G travel eSIM plans across 117+ countries with explicit non-HK exit IPs (SG/UK/JP) supporting Claude, ChatGPT & TikTok even in China.",
-  "version": "1.0.1",
+  "description": "Search 591 live 5G/4G travel eSIM plans across 117 countries with disclosed non-HK overseas exit IPs (SG/UK/JP) supporting Claude, ChatGPT & TikTok, check phone compatibility, and build 1-click checkout links.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.uyosim.com",
   "remotes": [
     {

@@ -1,0 +1,45 @@
+{
+  "name": "uyo-esim-mcp",
+  "version": "1.1.0",
+  "description": "Zero-dependency MCP server & AI Agent Skill for searching 591 live 5G/4G travel eSIM plans across 117 countries (with disclosed non-China/non-HK exit IPs supporting Claude, ChatGPT & TikTok) and generating 1-click guest checkout links.",
+  "type": "module",
+  "license": "MIT",
+  "author": "UYO LLC <partners@uyosim.com>",
+  "homepage": "https://www.uyosim.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kyrenc348-code/uyo-esim-mcp.git"
+  },
+  "bin": {
+    "uyo-esim-mcp": "./src/index.mjs",
+    "uyo-esim": "./scripts/uyo-esim-cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "files": [
+    "src/",
+    "scripts/",
+    "SKILL.md",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "test": "node ./scripts/smoke-test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "esim",
+    "travel",
+    "roaming",
+    "china-travel",
+    "japan-travel",
+    "ucp"
+  ]
+}
